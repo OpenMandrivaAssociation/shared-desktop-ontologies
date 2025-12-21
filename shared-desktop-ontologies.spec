@@ -6,6 +6,7 @@ License:	BSD
 Group:		System/Base
 Url:		https://sourceforge.net/projects/oscaf/
 Source0:	http://sourceforge.net/projects/oscaf/files/%{name}/%{version}/%{name}-%{version}.tar.bz2
+BuildRequires:	make
 BuildRequires:	kde4-macros
 BuildArch:	noarch
 
