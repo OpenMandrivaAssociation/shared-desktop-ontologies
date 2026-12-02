@@ -1,7 +1,7 @@
 Summary:	Semantic web to the desktop in terms of vocabulary
 Name:		shared-desktop-ontologies
 Version:	0.11.0
-Release:	13
+Release:	14
 License:	BSD
 Group:		System/Base
 Url:		https://sourceforge.net/projects/oscaf/
